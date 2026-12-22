@@ -1,4 +1,0 @@
-sqlldr userid=school_user control=C:\School\class.ctl
-
-sqlldr userid=school_user control=C:\School\student.ctl
- 
